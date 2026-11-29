@@ -1,3 +1,1 @@
-# غرب تکنیک
-
-سایت: https://gharbtechnic/
+farshadfaster6-design.github.io/gharbtechnic/
